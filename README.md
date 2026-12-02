@@ -58,7 +58,9 @@ The reproducible pipeline's canonical generated files are under `outputs/`; the 
 
 ## Public repository URL
 
-The required public URL is created once a team member pushes this folder to a public GitHub repository. From this folder:
+**https://github.com/OttO-Waao/cisc7204-Class_G-Team_04-FinalProjectArchive**
+
+The repository mirrors this archive. To reproduce it from scratch:
 
 ```bash
 git init
@@ -69,7 +71,7 @@ git remote add origin https://github.com/<account>/<repository>.git
 git push -u origin main
 ```
 
-`.gitignore` keeps `report/` out of the public repository because the PDF and DOCX carry student names and a team photograph; they travel in the Moodle archive instead. `.gitattributes` marks every file as binary (`* -text`) so the repository stores bytes exactly as in this archive, which keeps `checksums.sha256` valid on a fresh clone. After the push, record the repository URL here and in the Moodle submission comment.
+`.gitignore` keeps `report/` out of the public repository because the PDF and DOCX carry student names and a team photograph; they travel in the Moodle archive instead. `.gitattributes` marks every file as binary (`* -text`) so the repository stores bytes exactly as in this archive, which keeps `checksums.sha256` valid on a fresh clone.
 
 ## Research questions
 
@@ -116,6 +118,14 @@ Running the notebook or `python -m src.pipeline` regenerates:
 | T4 | `T4_correlation_by_period.csv` | `T4_recovery_index.csv` |
 
 The report (Appendix B) and the notebook's Markdown prose cite the reviewed set; the notebook's code and `verification/verify_package.py` use the pipeline set. `T3_source_market_composition.csv` is the full computed market table and carries the disruption-period Hong Kong and Taiwan shares that the reviewed `T2` reports as "where available".
+
+## Integrity check
+
+`checksums.sha256` lists a SHA-256 hash for every published file, in `<hash>  <path>` form. The two files under `report/` are not listed because they are not published. On Linux or macOS, verify from the project root with:
+
+```bash
+sha256sum -c checksums.sha256
+```
 
 ## Expected validation result
 

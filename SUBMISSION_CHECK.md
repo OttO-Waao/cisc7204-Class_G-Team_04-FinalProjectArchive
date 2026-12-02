@@ -10,7 +10,7 @@
 | Code manual | `CODE_MANUAL.md` | Complete |
 | Visual material supporting interpretation | `outputs/figures/F1-F6`, `outputs/report.html`; supplied report files preserved separately | Complete |
 | One extracted project folder containing all necessary components | This project root | Complete |
-| Public GitHub URL containing the team project | Run the publish commands in `README.md` section "Public repository URL", then record the URL here and in the Moodle comment | Pending: repository not pushed yet |
+| Public GitHub URL containing the team project | https://github.com/OttO-Waao/cisc7204-Class_G-Team_04-FinalProjectArchive | Published |
 
 ## Content checks
 
@@ -37,4 +37,4 @@ python -m pytest -q
 
 Then open `Team_04_Project_Final.ipynb` and run all cells from top to bottom for a full raw-data reproduction.
 
-The local package is complete and repository-ready. The GitHub URL itself is not a local file and must be added after the folder is published publicly.
+The package is complete and published. The public repository is https://github.com/OttO-Waao/cisc7204-Class_G-Team_04-FinalProjectArchive; it mirrors every packaged file except `report/`, which stays in the Moodle archive because it carries student identifiers.

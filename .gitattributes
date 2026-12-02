@@ -1,0 +1,3 @@
+# Store every byte exactly as it is on disk, so that checksums.sha256
+# validates on any clone regardless of the platform core.autocrlf setting.
+* -text
